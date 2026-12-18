@@ -1,0 +1,18 @@
+# Dependencies
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Mac and editor files
+.DS_Store
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
