@@ -75,7 +75,7 @@ Create a MySQL database named:
 
 `viva_order_system`
 
-Import the project's SQL database file when available.
+Import backend/database/viva_order_system.sql into the viva_order_system database using phpMyAdmin.
 
 ### 3. Start XAMPP
 
